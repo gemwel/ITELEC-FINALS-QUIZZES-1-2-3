@@ -9,4 +9,5 @@ db.sqlite3
 *.sqlite3
 .env
 .git-nested-backup/
+.git-nested-backup*/
 .sixth/
