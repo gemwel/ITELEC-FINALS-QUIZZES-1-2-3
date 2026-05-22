@@ -6,7 +6,7 @@ class Product(models.Model):
     price = models.FloatField()
 
     def product_info(self):
-        return f"{self.name} costs {self.price:g} per kg"
+        return f"{self.name} costs {self.price:g}"
 
     def __str__(self):
         return self.name

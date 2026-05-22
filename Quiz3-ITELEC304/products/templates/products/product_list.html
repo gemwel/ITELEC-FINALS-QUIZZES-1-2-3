@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fruit Product List</title>
+    <title>McDo Food Menu</title>
 </head>
 <body>
-    <h1>Online Fruit Product Display System</h1>
+    <h1>McDo Food Menu</h1>
 
     {% for product in products %}
-        <p>{{ product.name }} - &#8369;{{ product.price|floatformat:"0" }} per kg</p>
+        <p>{{ product.name }} - &#8369;{{ product.price|floatformat:"0" }}</p>
     {% empty %}
-        <p>No products available.</p>
+        <p>No menu items available.</p>
     {% endfor %}
 </body>
 </html>
